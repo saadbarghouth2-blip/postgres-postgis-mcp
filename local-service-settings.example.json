@@ -1,0 +1,12 @@
+{
+  "geoserver": {
+    "url": "http://localhost:8080/geoserver",
+    "username": "admin"
+  },
+  "postgres": {
+    "host": "localhost",
+    "port": 5432,
+    "dbname": "postgres",
+    "user": "postgres"
+  }
+}

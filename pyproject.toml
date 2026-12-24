@@ -1,0 +1,19 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "postgres-postgis-mcp"
+version = "1.0.0"
+description = "PostgreSQL / PostGIS MCP server using the Model Context Protocol"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+    "mcp>=1.26,<2",
+    "psycopg[binary]>=3.2,<4",
+    "sqlparse>=0.5,<1",
+    "pywin32>=306; sys_platform == \"win32\""
+]
+
+[tool.setuptools]
+py-modules = ["postgres_mcp_server", "local_service_credentials"]

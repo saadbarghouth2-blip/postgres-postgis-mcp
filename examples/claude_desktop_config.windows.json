@@ -1,0 +1,13 @@
+{
+  "mcpServers": {
+    "postgres-postgis-mcp": {
+      "command": "C:/path/to/postgres-postgis-mcp/.venv/Scripts/python.exe",
+      "args": [
+        "C:/path/to/postgres-postgis-mcp/launch.py"
+      ],
+      "env": {
+        "GIS_MCP_ALLOW_WRITES": "0"
+      }
+    }
+  }
+}

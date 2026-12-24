@@ -1,0 +1,8 @@
+[mcp_servers."postgres-postgis-mcp"]
+command = "C:/path/to/postgres-postgis-mcp/.venv/Scripts/python.exe"
+args = ["C:/path/to/postgres-postgis-mcp/launch.py"]
+startup_timeout_sec = 60
+tool_timeout_sec = 180
+
+[mcp_servers."postgres-postgis-mcp".env]
+GIS_MCP_ALLOW_WRITES = "0"
