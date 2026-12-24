@@ -2,7 +2,7 @@
 
 Use Codex, Claude Desktop, or another MCP client with PostgreSQL / PostGIS. This repository is independently installable and uses your own account, endpoint, and data. **9 tools** · MCP stdio · Python 3.11+.
 
-[العربية](README.ar.md) · [Tool reference](docs/TOOLS.md) · [Detailed API](docs/API.md) · [Configuration](docs/CONFIGURATION.md) · [Security](SECURITY.md)
+[Tool reference](docs/TOOLS.md) · [Detailed API](docs/API.md) · [Configuration](docs/CONFIGURATION.md) · [Security](SECURITY.md)
 
 ## Requirements
 
